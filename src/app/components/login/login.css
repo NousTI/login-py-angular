@@ -1,0 +1,134 @@
+.contenedor-login {
+  width: 300px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 20px;
+  background-color: rgb(74, 77, 80, 0.5);
+  backdrop-filter: blur(10px); 
+}
+
+#titulo-login {
+  text-align: center;
+  margin-bottom: 50px;
+  color: white;
+  font-size: 30px;
+}
+
+.boton-login {
+  width: 50%;
+  padding: 10px;
+  background-color: #767a7f;
+  color: white;
+  border: none;
+  border-radius: 20px;  
+  cursor: pointer;
+  font-size: 15px;
+  display: block;
+  margin: 20px auto 50px ;
+
+}
+
+#username, #password {
+ width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #767a7f;
+  border-radius: 20px;
+  background-color: #767a7f;
+  color: white;
+    
+}
+#username::placeholder, #password::placeholder {
+  color: #ccc;
+  
+}
+
+.form-group label {
+    color: white;
+    font-size: 15px;
+
+}
+
+.contenedor-auth {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.mensaje {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.contenedor-login {
+  width: 300px;
+  margin: auto;
+  padding: 50px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: rgb(74, 77, 80, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.contenedor-login h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+  font-size: 28px;
+}
+
+.contenedor-login input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #767a7f;
+  border-radius: 8px;
+  background-color: #767a7f;
+  color: white;
+  box-sizing: border-box;
+}
+
+.contenedor-login input::placeholder {
+  color: #ccc;
+}
+
+.contenedor-login button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #767a7f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.contenedor-login button[type="submit"]:hover {
+  background-color: #5a5d61;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #87ceeb;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 10px;
+  padding: 5px;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.link-btn:hover {
+  color: white;
+}
